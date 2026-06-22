@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Notes App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Notes App</h1>
+
+    <input type="hidden" id="noteId">
+
+    <input
+        type="text"
+        id="judul"
+        placeholder="Judul Catatan">
+
+    <textarea
+        id="isi"
+        placeholder="Isi Catatan"></textarea>
+
+    <button onclick="saveNote()">
+        Simpan
+    </button>
+
+    <hr>
+
+    <div id="notes"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
